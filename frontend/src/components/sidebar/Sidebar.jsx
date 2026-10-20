@@ -14,27 +14,33 @@ const Sidebar = () => {
         ${selectedConversation ? 'hidden sm:flex' : 'flex'}`}>
 
       {/* Logged-in-as profile header */}
-      <div className='flex items-center gap-3 mb-3 pb-3 border-b border-white/10 shrink-0'>
-        <div className='relative shrink-0'>
-          <img
-            src={`https://api.dicebear.com/7.x/avataaars/svg?seed=${authUser.username}`}
-            alt={authUser.fullName}
-            className='w-11 h-11 rounded-full ring-2 ring-blue-500/50'
-          />
-          <span className='absolute bottom-0 right-0 w-3 h-3 rounded-full bg-green-500 border-2 border-[#0f172a]' />
-        </div>
+      <div className='flex items-center justify-between gap-3 mb-3 pb-3 border-b border-white/10 shrink-0'>
+        {/* left */}
+        <div className='flex items-center gap-3 justify-center'>
+          <div className='relative shrink-0'>
+            <img
+              src={`https://api.dicebear.com/7.x/avataaars/svg?seed=${authUser.username}`}
+              alt={authUser.fullName}
+              className='w-11 h-11 rounded-full ring-2 ring-blue-500/50'
+            />
+            <span className='absolute bottom-0 right-0 w-3 h-3 rounded-full bg-green-500 border-2 border-[#0f172a]' />
+          </div>
 
-        <div className='flex flex-col min-w-0'>
-          <span className='text-white font-semibold truncate leading-tight'>
-            {authUser.fullName}
-          </span>
+          <div className='flex flex-col min-w-0'>
+            <span className='text-white font-semibold truncate leading-tight'>
+              {authUser.fullName}
+            </span>
+          </div>
+        </div>
+        {/* right */}
+        <div className='mb-2'>
+          <LogoutButton />
         </div>
       </div>
 
       <SearchInput />
       <div className='divider px-3 opacity-20 shrink-0'></div>
       <Conversations />
-      <LogoutButton />
     </div>
   )
 }

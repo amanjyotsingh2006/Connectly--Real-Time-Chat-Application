@@ -8,12 +8,11 @@ const LogoutButton = () => {
   return (
     <div className='mt-auto pt-3 border-t border-white/10 shrink-0'>
       {!loading ? (
-        <button
+        <button 
           onClick={logout}
           className='w-full flex items-center gap-2 text-gray-400 hover:text-red-400 text-sm transition-colors'
         >
-          <BiLogOut className="w-5 h-5" />
-          Log out
+          <BiLogOut className="w-6 h-6" />
         </button>
       ) : (
         <span className='loading loading-spinner loading-sm mx-auto block'></span>
