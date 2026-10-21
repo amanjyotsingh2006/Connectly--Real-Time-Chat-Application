@@ -4,10 +4,10 @@ import MessageContainer from '../../components/messagecontainer/messages/Message
 
 const Home = () => {
     return (
-        <div className="flex h-screen w-screen overflow-hidden bg-[#111820]">
+        <div className="fixed inset-0 flex overflow-hidden bg-[#111820]">
             <Sidebar />
 
-            <main className="min-w-0 min-h-0 flex-1 overflow-hidden">
+            <main className="h-full min-w-0 min-h-0 flex-1 overflow-hidden">
                 <MessageContainer />
             </main>
         </div>

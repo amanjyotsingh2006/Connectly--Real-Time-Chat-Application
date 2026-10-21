@@ -10,8 +10,8 @@ const Sidebar = () => {
   const { authUser } = useAuthContext();
 
   return (
-    <div className={`w-full sm:w-[370px] sm:min-h-screen shrink-0 h-full overflow-hidden border-r border-white/10 p-4 flex-col
-        ${selectedConversation ? 'hidden sm:flex' : 'flex'}`}>
+    <div className={`w-full sm:w-[370px] shrink-0 h-full overflow-hidden border-r border-white/10 p-4 flex-col
+    ${selectedConversation ? 'hidden sm:flex' : 'flex'}`}>
 
       {/* Logged-in-as profile header */}
       <div className='flex items-center justify-between gap-3 mb-3 pb-3 border-b border-white/10 shrink-0'>

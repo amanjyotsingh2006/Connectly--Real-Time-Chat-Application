@@ -2,9 +2,11 @@
 @plugin "daisyui";
 
 html,
-body,
-#root {
+body {
   height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #0b1220;
 }
 
 #root {
@@ -12,25 +14,33 @@ body,
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
-  background-attachment: fixed;
+  height: 100%;
+  height: 100dvh;
   width: 100%;
-  height: 100vh;
+  overflow-x: hidden;
+  overflow-y: auto;            /* lets Login / SignUp scroll on phones */
+  overscroll-behavior: contain;
 }
 
-::-webkit-scrollbar{
+/* Make the pages' min-h-screen follow the dynamic viewport on mobile */
+#root .min-h-screen {
+  min-height: 100dvh;
+}
+
+::-webkit-scrollbar {
   width: 8px;
 }
 
-::-webkit-scrollbar-track{
+::-webkit-scrollbar-track {
   background: #555;
 }
 
-::-webkit-scrollbar-thumb{
+::-webkit-scrollbar-thumb {
   background: #121212;
   border-radius: 5px;
 }
 
-::-webkit-scrollbar-thumb:hover{
+::-webkit-scrollbar-thumb:hover {
   background: #242424;
 }
 
@@ -60,6 +70,6 @@ body,
 
   40%,
   60% {
-    transform: translate3d(4px, 0, 0); /* ✅ fixed comma */
+    transform: translate3d(4px, 0, 0);
   }
 }

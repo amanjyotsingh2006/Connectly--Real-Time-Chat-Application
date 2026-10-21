@@ -64,7 +64,10 @@ const MessageInput = () => {
   }
 
   return (
-    <form className="px-4 py-3 border-t border-white/10 shrink-0" onSubmit={handleSubmit}>
+    <form
+      className="px-4 pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] border-t border-white/10 shrink-0"
+      onSubmit={handleSubmit}
+    >
 
       {/* File preview before sending */}
       {selectedFile && (
@@ -126,7 +129,7 @@ const MessageInput = () => {
 
         <input
           type="text"
-          className="text-sm rounded-full block w-full h-12 pl-10 pr-24 bg-white/5 border border-white/10 text-white placeholder:text-gray-500 focus:outline-none focus:border-blue-500 transition-colors"
+          className="text-base sm:text-sm rounded-full block w-full h-12 pl-10 pr-24 bg-white/5 border border-white/10 text-white placeholder:text-gray-500 focus:outline-none focus:border-blue-500 transition-colors"
           placeholder={selectedFile ? "Add a caption (optional)" : "Send a message"}
           value={message}
           onChange={(e) => setMessage(e.target.value)}

@@ -18,8 +18,8 @@ const MessageContainer = () => {
     const isOnline = selectedConversation && onlineUsers.includes(selectedConversation._id);
 
     return (
-        <div className={`flex-1 min-w-0 min-h-0 h-full flex-col
-            ${selectedConversation ? 'flex' : 'hidden sm:flex'}`}>
+        <div className={`flex-1 min-w-0 min-h-0 h-full overflow-hidden flex-col ${selectedConversation ? 'flex' : 'hidden sm:flex'
+            }`}>
             {!selectedConversation ? (<NoChatSelected />) :
                 (<>
                     {/* Chat header */}
